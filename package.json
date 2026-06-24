@@ -1,0 +1,28 @@
+{
+  "name": "astryx-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@astryxdesign/cli": "^0.0.15",
+    "@astryxdesign/core": "^0.0.15",
+    "@astryxdesign/theme-default": "^0.0.15",
+    "@stylexjs/stylex": "^0.19.0",
+    "next": "^16.2.9",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "@types/react": "^19.2.17",
+    "typescript": "^6.0.3"
+  }
+}
